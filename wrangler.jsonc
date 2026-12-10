@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "owee-karaoke-songlist",
+  "compatibility_date": "2026-12-01",
+  // Static-only Worker for the 'owee' branch build (CRA output in ./build).
+  "assets": {
+    "directory": "./build",
+    // SPA fallback: unknown paths serve index.html (replaces the Netlify _redirects rule).
+    "not_found_handling": "single-page-application"
+  }
+}
